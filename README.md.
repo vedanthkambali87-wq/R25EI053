@@ -1,29 +1,35 @@
-# About Me
+# Vedanth Kambali
 
-Hi, I'm Vedanth Kambali, a B.Tech student pursuing Computer Science and Engineering with a specialization in the Internet of Things (IoT).
+My Engineering Portfolio – CSE (IoT)
 
-I am passionate about technology, programming, software development, and cybersecurity. I enjoy learning new programming languages and building practical projects to improve my technical and problem-solving skills.
+I am Vedanth Kambali, currently pursuing B.Tech in Computer Science and Engineering with a specialization in IoT. I have been learning C, C++, Python, JavaScript, HTML, CSS and MySQL. I am interested in software development, cybersecurity, web development and IoT systems.
 
-## Technical Skills
+This repository serves as my personal engineering portfolio to document my technical skills, learning journey, projects and future goals.
 
-- C and C++ Programming
-- Python
-- HTML, CSS and JavaScript
-- MySQL and DBMS
-- Git and GitHub
-- Internet of Things (IoT)
+**Learning:** C++, Data Structures and Algorithms, Python and Web Development.
 
-## Currently Learning
+**Interested in:** IoT, Cybersecurity, Software Development and Hardware Integration.
 
-- Data Structures and Algorithms
-- Web Development
-- Cybersecurity
-- Software Development
+**Goal:** Build practical projects, participate in hackathons and secure an internship.
 
-## My Goal
+## Projects
 
-To become a skilled software engineer, develop innovative projects, and continuously improve my technical knowledge through practical experience.
+### 1. 2D Editor
 
-## GitHub
+A 2D editor project focused on developing interactive editing functionality.
 
-[vedanthkambali87-wq](https://github.com/vedanthkambali87-wq)
+### 2. IoT Gaming Controller
+
+An IoT-based gaming controller project focused on hardware and software integration.
+
+## Collaboration Log
+
+**Activity:** Collaborative coding practice using GitHub, VS Code and GitLens.
+
+**Partner Name:** [Partner Name]
+
+**GitHub Username:** [Partner Username]
+
+**What I Built:** Created a C greet() function that accepts a name and prints a personalized welcome message.
+
+**What I Learned:** Learned how to manage Git commits, collaborate using GitHub and inspect commit history using GitLens.
